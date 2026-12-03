@@ -11,6 +11,12 @@ If you have any suggestions or want to contribute, please open an issue or submi
 ## EEG Foundation Models
 
 ### 2026 
+- **EEG-Video-R1: Do Spatio-Temporal Grounding and Reasoning in Video-LLMs Transfer to Brain Signals?**  
+  [paper](https://arxiv.org/abs/2611.38342) · *Negin Baghbanzadeh et al.* (arXiv 2026; [arXiv:2611.38342](https://arxiv.org/abs/2611.38342)) · [code](unknown)
+
+- **SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling**  
+  [paper](https://arxiv.org/abs/2611.39745) · *Yongchang Gao et al.* (arXiv 2026; [arXiv:2611.39745](https://arxiv.org/abs/2611.39745))
+
 - **PhyMind: Physics-Informed Masked Autoencoding for EEG Foundation Models**  
   [paper](https://arxiv.org/abs/2611.28856) · *A Adith* (arXiv 2026; [arXiv:2611.28856](https://arxiv.org/abs/2611.28856)) · [code](https://github.com/PhyMind/PhyMind)
 
